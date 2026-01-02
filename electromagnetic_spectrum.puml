@@ -1,55 +1,66 @@
-@startuml
-scale 1200 width
-skinparam BackgroundColor #fff/aaf
+@startwbs
+title Electromagnetic Spectrum
 skinparam shadowing true
-title Electromagnetic Spectrum: Wavelength and Energy
+skinparam BackgroundColor #fff/aaf
+<style>
+wbsDiagram {
+  node {
+    BackgroundColor #fff-#aaf
+  }
+  .radio {
+    BackgroundColor #E3F2FD-ffffff
+  }
+  .micro {
+    BackgroundColor #C8E6C9-ffffff
+  }
+  .ir {
+    BackgroundColor #FFF9C4-ffffff
+  }
+  .visible {
+    BackgroundColor #FFB74D-ffffff
+  }
+  .uv {
+    BackgroundColor #FFCCBC-ffffff
+  }
+  .xray {
+    BackgroundColor #CE93D8-ffffff
+  }
+  .gamma {
+    BackgroundColor #B0BEC5-ffffff
+  }
+}
+</style>
 
-!define RADIO #E3F2FD/ffffff
-!define MICRO #C8E6C9/ffffff
-!define IR #FFF9C4/ffffff
-!define VIS #020201ff/ffffff
-!define UV #FFCCBC/ffffff
-!define XRAY #CE93D8/ffffff
-!define GAMMA #B0BEC5/ffffff
+* Electromagnetic\nSpectrum
+** Long Wavelength\nLow Energy
+*** Radio Waves <<radio>>
+**** Wavelength:\nmeters to km
+**** Energy:\nmilli-eV
+**** Non-ionizing
+*** Microwaves <<micro>>
+**** Wavelength:\nmm to cm
+*** Infrared <<ir>>
+**** Wavelength:\nmicrometers
+** Medium Range
+*** Visible Light <<visible>>
+**** 400-700 nm
+**** Human vision
+*** Ultraviolet <<uv>>
+**** 10-400 nm
+**** Can damage DNA
+** Short Wavelength\nHigh Energy
+*** X-rays <<xray>>
+**** 0.01-10 nm
+**** kilo-eV
+**** **IONIZING**
+*** Gamma Rays <<gamma>>
+**** < 0.01 nm
+**** mega-eV
+**** **IONIZING**
 
-skinparam defaultTextAlignment center
-
-rectangle " " as spacer1 #white
-rectangle "Radio Waves\n\n**Wavelength:**\nmeters to kilometers\n\n**Energy:**\nmilli-eV\n\n**Safe**" as radio RADIO
-rectangle "Microwaves\n\n**Wavelength:**\nmillimeters to\ncentimeters" as micro MICRO
-rectangle "Infrared\n\n**Wavelength:**\nmicrometers\n(μm)" as ir IR
-rectangle "Visible Light\n\n**Wavelength:**\n400-700\nnanometers\n\n**Human Vision**" as visible VIS
-rectangle "Ultraviolet\n\n**Wavelength:**\n10-400\nnanometers\n\n**Can Damage**" as uv UV
-rectangle "X-rays\n\n**Wavelength:**\n0.01-10\nnanometers\n\n**Energy:**\nkilo-eV\n\n**IONIZING**" as xray XRAY
-rectangle "Gamma Rays\n\n**Wavelength:**\n< 0.01\nnanometers\n\n**Energy:**\nmega-eV\n\n**IONIZING**" as gamma GAMMA
-rectangle " " as spacer2 #white
-
-spacer1 -[hidden]-> radio
-radio -[hidden]-> micro
-micro -[hidden]-> ir
-ir -[hidden]-> visible
-visible -[hidden]-> uv
-uv -[hidden]-> xray
-xray -[hidden]-> gamma
-gamma -[hidden]-> spacer2
-
-note bottom of spacer1
-**LONGER WAVELENGTH →**
-**Lower Frequency**
-**Lower Energy**
-**Cannot Ionize Atoms**
-end note
-
-note bottom of spacer2
-**→ SHORTER WAVELENGTH**
-**Higher Frequency**
-**Higher Energy**
-**Can Strip Electrons**
-end note
-
-legend top
-All electromagnetic radiation travels at light speed: **c = 299,792,458 m/s**
-Energy-wavelength relationship: **E = hc/λ** where h = Planck's constant
+legend bottom
+E = hc/λ
+c = 299,792,458 m/s
 end legend
 
-@enduml
+@endwbs
