@@ -1,0 +1,31 @@
+ALARA:: As Low As Reasonably Achievable. A safety principle. Use minimum radiation necessary. Get the job done. No more.
+Anode:: The positive electrode. In X-ray tubes, electrons hit it. It produces X-rays. Usually made of tungsten.
+Attenuation:: The reduction of X-ray intensity. Happens when passing through matter. Some rays absorb. Some scatter. Fewer exit than enter.
+Attenuation Coefficient:: A number showing how much material reduces X-rays. Symbol is μ. Higher means more blocking. Used in exponential decay formula.
+Barn:: A unit of cross section. Equals $10^{-24}$ square centimeters. Named as a joke. Very small. At atomic scale, very large.
+Bragg's Law:: Describes X-ray diffraction by crystals. Relates wavelength, angle, and spacing. Used in crystallography. Used in crystal optics.
+Bremsstrahlung:: German for "braking radiation." Occurs when electrons decelerate. They hit an anode. Energy converts to X-rays. Main production method.
+Cathode:: The negative electrode. Emits electrons when heated. In X-ray tubes, the electron source. Opposite of anode.
+Collimator:: A device that shapes the X-ray beam. Blocks unwanted rays. Reduces scatter. Improves image quality.
+Compton Scattering:: X-ray hits outer electron. Both continue with less energy. Changes direction randomly. Creates noise in images. Common with medium-energy X-rays.
+Cross Section:: Effective area for interaction. Not physical size. Measures probability. Bigger means more likely to interact. Units are barns.
+CT Scan:: Computed Tomography. Many X-ray images from different angles. Computer reconstructs 3D view. More radiation than regular X-rays. Better detail.
+Dosimeter:: A device that measures radiation exposure. Workers wear them. Tracks cumulative dose. Ensures safety limits not exceeded.
+Fluoroscopy:: Real-time X-ray imaging. Moving pictures. Used to guide procedures. Higher radiation than static X-rays. Doctor watches on screen.
+Fresnel Zone Plate:: A focusing device. Circular pattern of rings. Uses diffraction. Works like a lens but different principle. Used in X-ray microscopes.
+Grazing Incidence:: X-rays hitting surface at very shallow angle. Less than one degree. Only way X-rays reflect off mirrors. Critical for X-ray telescopes.
+Half-Value Layer:: Thickness of material that stops half the X-rays. Practical measure. Easy to understand. Depends on material and X-ray energy.
+Ionizing Radiation:: Radiation that strips electrons from atoms. X-rays are ionizing. Damages cells. Damages DNA. Causes cancer. Cumulative effect.
+Monochromator:: Device that selects single X-ray wavelength. Uses crystal diffraction. Removes other wavelengths. Creates pure beam. Used in research.
+Pair Production:: X-ray converts to electron and positron. Requires very high energy. Above 1.022 MeV. Energy becomes matter. Einstein's equation.
+Photoelectric Absorption:: X-ray transfers all energy to electron. Electron ejects from atom. X-ray disappears completely. Common with heavy atoms. Why lead shields work.
+Polycapillary Optics:: Bundle of tiny glass tubes. X-rays bounce inside. Multiple reflections focus beam. Cheap compared to mirrors. Robust and practical.
+Radiography:: Making images with X-rays. The standard X-ray picture. Film or digital. Shows bones clearly. Soft tissue less clear.
+Refractive Index:: How much light bends in material. For X-rays, nearly one. Almost no bending. Why regular lenses do not work for X-rays.
+Scatter:: X-rays changing direction after interaction. Creates noise. Blurs images. Reduced by grids and collimators. Cannot eliminate completely.
+Synchrotron:: A particle accelerator. Electrons circle at high speed. Produces very bright X-rays. Used for research. Enormous and expensive.
+Triboluminescence:: Light from friction or tearing. Scotch tape in vacuum produces X-rays this way. Static electricity accelerates electrons. They hit molecules. X-rays emerge.
+Tungsten:: A metal. High melting point. Used for anodes in X-ray tubes. Produces good X-rays. Can handle the heat.
+X-Ray:: Electromagnetic radiation. Wavelength 0.01 to 10 nanometers. High energy. Penetrates matter. Discovered by Röntgen in 1895.
+Zone Plate:: See Fresnel Zone Plate.
+

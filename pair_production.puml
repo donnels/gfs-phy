@@ -1,0 +1,45 @@
+@startuml
+title Pair Production: Energy to Matter
+skinparam shadowing true
+skinparam BackgroundColor #fff/aaf
+skinparam participantBackgroundColor #fff/aaf
+skinparam SequenceLifeLineBackgroundColor #aaf-fff
+hide footbox
+participant "High Energy\nX-ray" as X
+participant "Nucleus" as N
+participant "Electron" as E
+participant "Positron" as P
+participant "Annihilation\nPhotons" as G
+
+X -> N: X-ray passes near\nnucleus (>1.022 MeV)
+activate X
+X -> N: Strong electromagnetic\nfield interaction
+activate N
+X -> E: Energy converts\nto electron
+activate E
+X -> P: And positron\n(antimatter)
+activate P
+deactivate X
+note right of X
+  X-ray disappears.
+  Mass created from energy.
+  E = mc²
+end note
+E -> E: Electron flies away
+P -> P: Positron flies away
+deactivate N
+P -> E: Positron eventually\nfinds electron
+P -> G: Annihilation creates\ntwo photons
+activate G
+deactivate P
+deactivate E
+G -> G: Two gamma rays\nat 511 keV each
+deactivate G
+
+note right of G
+  Total energy conserved.
+  2 × 511 keV = 1.022 MeV
+  (rest mass of e⁻ and e⁺)
+end note
+
+@enduml

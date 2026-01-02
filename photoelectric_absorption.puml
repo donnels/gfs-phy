@@ -1,0 +1,40 @@
+@startuml
+title Photoelectric Absorption
+skinparam shadowing true
+skinparam BackgroundColor #fff/aaf
+skinparam participantBackgroundColor #fff/aaf
+skinparam SequenceLifeLineBackgroundColor #aaf-fff
+hide footbox
+participant "X-ray" as X
+participant "Atom" as A
+participant "Inner\nElectron" as E1
+participant "Outer\nElectron" as E2
+participant "Fluorescence\nPhoton" as F
+
+X -> A: X-ray photon\napproaches atom
+activate X
+X -> E1: X-ray hits\ninner electron
+activate E1
+X -> X: X-ray disappears\n(all energy transferred)
+deactivate X
+E1 -> E1: Electron absorbs\nall energy
+E1 -> A: Electron ejected\nfrom atom
+deactivate E1
+activate A
+A -> A: Vacancy in\ninner shell
+E2 -> A: Outer electron\ndrops down
+activate E2
+A -> F: Excess energy\nreleased as photon
+activate F
+deactivate A
+deactivate E2
+F -> F: Lower energy\nX-ray or visible light
+deactivate F
+
+note right of F
+  This is why lead glows
+  faintly under X-rays.
+  Fluorescence.
+end note
+
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+title Compton Scattering: Partial Energy Transfer
+skinparam shadowing true
+skinparam BackgroundColor #fff/aaf
+skinparam participantBackgroundColor #fff/aaf
+skinparam SequenceLifeLineBackgroundColor #aaf-fff
+hide footbox
+participant "X-ray" as X
+participant "Atom" as A
+participant "Outer\nElectron" as E
+participant "Scattered\nX-ray" as X2
+
+X -> A: X-ray photon\napproaches
+activate X
+X -> E: X-ray hits\nouter electron
+activate E
+X -> X: Photon transfers\nsome energy
+X -> X2: X-ray continues\nwith less energy
+activate X2
+deactivate X
+E -> E: Electron gains\nkinetic energy
+E -> A: Electron knocked\nout of atom
+deactivate E
+X2 -> X2: Scattered X-ray\ntravels in new direction
+deactivate X2
+
+note right of X2
+  Lower energy than original.
+  Random direction.
+  Creates image noise.
+end note
+
+@enduml

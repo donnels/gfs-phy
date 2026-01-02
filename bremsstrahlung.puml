@@ -1,0 +1,34 @@
+@startuml
+title Bremsstrahlung: Electron Braking Radiation
+skinparam shadowing true
+skinparam BackgroundColor #fff/aaf
+skinparam participantBackgroundColor #fff/aaf
+skinparam SequenceLifeLineBackgroundColor #aaf-fff
+hide footbox
+participant "Cathode" as C
+participant "Electron" as E
+participant "Tungsten\nAnode" as A
+participant "X-ray" as X
+
+C -> E: Heat releases electron
+activate E
+E -> E: High voltage\naccelerates
+E -> A: Electron approaches\nat high speed
+activate A
+E -> A: Electron enters\nelectric field of nucleus
+E -> E: Electron decelerates\nrapidly
+E -> X: Energy released\nas X-ray photon
+activate X
+E -> A: Electron stopped\nor deflected
+deactivate E
+X -> X: X-ray escapes
+deactivate X
+deactivate A
+
+note right of X
+  Photon energy depends on
+  how much electron slowed.
+  More braking = harder X-ray.
+end note
+
+@enduml

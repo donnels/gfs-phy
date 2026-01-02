@@ -1,0 +1,652 @@
+= X-Rays: Creation, Use, and Abuse
+:toc: right
+:toclevels: 5
+:sectnums:
+:sectnumlevels: 5
+
+== What X-Rays Are
+
+X-rays are electromagnetic radiation. They have short wavelengths. They have high energy. Wilhelm Röntgen discovered them in 1895. He called them X-rays because they were unknown.
+
+They sit between ultraviolet light and gamma rays on the spectrum. Their wavelength ranges from 0.01 to 10 nanometers. This makes them powerful. This makes them dangerous.
+
+== X-Rays, Light, and Radio: The Spectrum
+
+All are electromagnetic radiation. All travel at light speed. All are waves. All are photons. Only energy differs.
+
+Radio waves are longest. Meters to kilometers. Low frequency. Low energy. They bounce off the ionosphere. They carry broadcasts. They penetrate walls easily. They cannot harm tissue.
+
+Visible light is middle. 400 to 700 nanometers. This is what eyes detect. This is what plants use. Energy is moderate. Enough to see by. Not enough to ionize.
+
+X-rays are short. 0.01 to 10 nanometers. High frequency. High energy. They penetrate matter. They ionize atoms. They break bonds. They damage DNA.
+
+The difference is wavelength. The difference is energy. Same phenomenon. Different scales. Different effects.
+
+Formula connects them:
+
+$$E = \frac{h \cdot c}{\lambda}$$
+
+Small wavelength means large energy. Radio waves have millielectronvolts. Visible light has few electronvolts. X-rays have kiloelectronvolts. Same equation. Different numbers. Different dangers.
+
+== How X-Rays Interact with Matter
+
+=== The Three Main Interactions
+
+X-rays hit matter. Three things can happen. Each depends on energy. Each depends on what the X-ray hits.
+
+==== Photoelectric Absorption
+
+The X-ray hits an electron. The electron absorbs all the energy. The electron flies out of its atom. The X-ray disappears completely.
+
+This happens with low-energy X-rays. It happens with heavy atoms. Lead absorbs X-rays this way. So does bone. So does calcium.
+
+The electron leaves a hole. Another electron fills it. This releases a photon. Usually a lower-energy X-ray. Sometimes visible light.
+
+This is why lead shields work. This is why bones show white on X-rays. They absorb. Other tissue does not.
+
+image::photoelectric_absorption.svg[Photoelectric Absorption]
+
+==== Compton Scattering
+
+The X-ray hits an outer electron. The electron takes some energy. The X-ray bounces away. Both continue traveling. Both have less energy than before.
+
+This happens with medium-energy X-rays. It happens with light atoms. Water scatters X-rays this way. So does soft tissue. So does most of your body.
+
+The scattered X-ray changes direction. It goes somewhere random. It might hit a detector. It might not. This creates noise. This blurs images. Radiologists call it scatter. Engineers hate it.
+
+Collimators reduce scatter. Grids reduce scatter. Good technique reduces scatter. But scatter always exists. It cannot be eliminated completely.
+
+image::compton_scattering.svg[Compton Scattering]
+
+==== Pair Production
+
+The X-ray passes near a nucleus. The electromagnetic field is strong. The X-ray converts into matter. An electron appears. A positron appears. Both fly outward.
+
+This only happens with very high-energy X-rays. Above 1.022 MeV. This is twice the electron rest mass. Energy becomes mass. Einstein's equation in action.
+
+Medical X-rays are not this strong. But radiation therapy sometimes is. Cosmic X-rays often are. The positron finds an electron. They annihilate. Two new photons emerge. The cycle continues.
+
+image::pair_production.svg[Pair Production]
+
+=== What Cross Section Means
+
+Cross section measures interaction probability. It is not a real area. It is an effective area. Bigger cross section means more likely to interact.
+
+Think of it this way. A target sits in a beam. X-rays shoot at it. How many hit? The number depends on cross section.
+
+Physicists measure cross sections in barns. One barn equals $10^{-24}$ square centimeters. This is tiny. Roughly the size of a nucleus. The name is a joke. "Couldn't hit the broad side of a barn." But at atomic scales, a barn is huge.
+
+==== Cross Section Variables
+
+Cross section depends on X-ray energy. Low energy means high cross section. High energy means low cross section. The X-ray passes through more easily.
+
+Cross section depends on atomic number. High Z means high cross section. Lead has Z=82. It stops X-rays. Carbon has Z=6. X-rays pass through.
+
+Cross section depends on interaction type. Each type has its own cross section. Add them together. You get the total cross section. This tells you overall interaction probability.
+
+==== Attenuation
+
+X-rays passing through matter get attenuated. Some are absorbed. Some are scattered. Fewer emerge than entered.
+
+The math is exponential. The formula is simple:
+
+$$I = I_0 e^{-\mu x}$$
+
+$I_0$ is initial intensity. $I$ is final intensity. $x$ is thickness. $\mu$ is the attenuation coefficient.
+
+The attenuation coefficient depends on cross section. Big cross section means big $\mu$. Big $\mu$ means more attenuation. Less gets through.
+
+This is why thick bone blocks X-rays. This is why air does not. Same X-ray energy. Different attenuation. Different cross sections. Different images.
+
+==== Half-Value Layer
+
+How thick must material be to stop half the X-rays? This is the half-value layer. It is practical. It is measurable. It is useful.
+
+For lead and diagnostic X-rays, the half-value layer is millimeters. A few millimeters stop half. A few more stop half the remainder. Ten half-value layers stop 99.9%.
+
+For water and the same X-rays, the half-value layer is centimeters. Your body is mostly water. Most X-rays pass through. Some scatter. Some absorb. The detector sees the difference.
+
+This difference is the image. Different densities. Different cross sections. Different attenuation. Shades of gray. Information.
+
+== How to Create X-Rays
+
+=== The Basic Method
+
+You need a vacuum tube. You need a cathode. You need an anode. You need high voltage.
+
+The process is simple:
+
+1. Heat the cathode
+2. Electrons boil off
+3. High voltage accelerates them
+4. They hit the anode
+5. They slow down suddenly
+6. Energy converts to X-rays
+
+This is called Bremsstrahlung radiation. It means "braking radiation" in German. The electrons brake. They release energy. That energy is X-rays.
+
+image::bremsstrahlung.svg[Bremsstrahlung Radiation]
+
+=== The Equipment
+
+Modern X-ray tubes use tungsten anodes. Tungsten has a high melting point. It can take the heat. It produces good X-rays.
+
+You need 30,000 to 150,000 volts. More voltage means shorter wavelengths. Shorter wavelengths penetrate better. But they also damage more.
+
+The tube must be cool. Water cools most tubes. Air cools smaller tubes. Heat is the enemy. Heat destroys tubes.
+
+=== Exotic Methods
+
+==== Scotch Tape
+
+Peel tape in a vacuum. It makes X-rays. This sounds impossible. It is not.
+
+Scientists discovered this in 2008. They used a machine. They peeled tape at three centimeters per second. The tape glowed. The glow was X-rays.
+
+The mechanism is triboluminescence. Peeling creates static electricity. Electrons jump across the gap. They hit adhesive molecules. Energy releases as light. Some of that light is X-rays.
+
+The X-rays are weak. They are brief. But they can image bones. Researchers X-rayed a finger. The image was clear. The equipment cost almost nothing.
+
+This will not replace medical X-rays. But it could work in poor countries. It could work in space. It could work in emergencies. No power grid needed. Just tape.
+
+==== Colliding Particles
+
+Particle accelerators make X-rays. Electrons circle at near light speed. They curve. Curved acceleration produces radiation. This is synchrotron radiation.
+
+Synchrotron X-rays are bright. They are precise. They are tunable. Scientists use them to study proteins. They use them to study materials. They use them to study chemicals.
+
+Dozens of facilities exist worldwide. They are enormous. They cost billions. But the X-rays they produce cannot be matched. They reveal atomic details. They show electron movements. They map molecular machines.
+
+==== Lightning and Sparks
+
+Lightning produces X-rays. Satellites detect them. Aircraft flying through storms measure them. The mechanism is still debated.
+
+Strong electric fields accelerate electrons. The electrons hit air molecules. They create more electrons. These cascade. Some reach X-ray energies.
+
+Lab sparks also make X-rays. Van de Graaff generators produce them. Tesla coils produce them. Any strong discharge can do it. Early experimenters were exposed without knowing. Their hands burned. Their eyes damaged. They learned the hard way.
+
+==== Sonoluminescence
+
+Collapse a bubble in water. It makes light. Sometimes it makes X-rays.
+
+Sound waves create bubbles. The bubbles grow. Then they collapse violently. The collapse heats the inside. Temperatures reach thousands of degrees. Light flashes out.
+
+Some researchers claim X-rays emerge. Others dispute this. The measurements are difficult. The flashes are tiny. The X-rays, if real, are extremely weak.
+
+But the physics is fascinating. A bubble. Sound. Light. Perhaps X-rays. All from collapsing nothing.
+
+==== Cosmic Sources
+
+Space is full of X-rays. Black holes emit them. Neutron stars emit them. Supernovas emit them. The sun emits them.
+
+These X-rays cannot reach the ground. The atmosphere blocks them. This protected early life. Without it, X-rays would sterilize Earth.
+
+Satellites study cosmic X-rays. They map the violent universe. They see matter falling into black holes. They watch stars explode. They measure temperatures of millions of degrees.
+
+The universe is an X-ray machine. A huge one. An ancient one. Always on.
+
+== How to Focus X-Rays
+
+=== The Problem with Regular Lenses
+
+Glass lenses do not work. X-rays pass straight through. The refractive index is nearly one. Almost no bending occurs.
+
+This is because X-rays have high energy. Electrons cannot respond fast enough. They cannot create the polarization needed. No polarization means no refraction. No refraction means no focusing.
+
+You cannot make eyeglasses for X-rays. You cannot make telescopes the normal way. You cannot use microscopes. Different methods are needed.
+
+=== Grazing Incidence Mirrors
+
+X-rays reflect off surfaces. But only at shallow angles. Very shallow. Less than one degree.
+
+The X-ray must graze the surface. Nearly parallel to it. Then it reflects. Hit it head-on and it penetrates. The angle must be small.
+
+This is called total external reflection. It is backwards from visible light. Light reflects at any angle. X-rays only reflect when grazing.
+
+Materials that work:
+
+* Gold
+* Nickel
+* Iridium
+* Platinum
+* Any dense, smooth metal
+
+The surface must be perfect. Roughness scatters X-rays. Roughness ruins focus. Polishing must be near-atomic level. This is expensive. This is difficult.
+
+Telescopes use this method. Chandra X-ray Observatory uses nested mirrors. X-rays graze one surface. Then another. They focus at a detector. The mirrors are cylinders. The X-rays enter from the side. They bounce twice. They converge.
+
+=== Zone Plates
+
+Fresnel zone plates work like lenses. But they use diffraction. Not refraction.
+
+They are circular patterns. Alternating rings. Opaque and transparent. The rings have precise widths. X-rays pass through transparent rings. They block at opaque rings.
+
+The transmitted X-rays interfere. Constructive interference at the focus. Destructive interference elsewhere. The pattern creates a focal point.
+
+Materials used:
+
+* Gold rings on silicon
+* Tungsten on diamond
+* Tantalum on silicon nitride
+
+The rings must be nanometers wide. The outermost ring sets resolution. Smaller rings mean better resolution. But making them is hard. Electron beam lithography works. But it is slow. Each zone plate takes hours.
+
+X-ray microscopes use zone plates. They achieve 10-nanometer resolution. They image cells. They image nanostructures. They image materials at atomic scale.
+
+=== Multilayer Mirrors
+
+Stack thin layers. Alternate materials. Each layer is nanometers thick. X-rays reflect from each interface.
+
+The reflections add constructively. This happens at specific angles. Specific wavelengths. The mirror becomes selective. It reflects X-rays you want. It transmits others.
+
+Common layer pairs:
+
+* Molybdenum/Silicon
+* Tungsten/Silicon
+* Nickel/Carbon
+
+The layers must be uniform. The thickness must be precise. Errors cause blur. Errors cause loss. Deposition machines create them. Sputtering. Evaporation. Atomic layer deposition.
+
+Synchrotrons use multilayer mirrors. They select X-ray energies. They focus beams. They increase intensity. Research depends on them.
+
+=== Capillary Optics
+
+Hollow glass tubes. Very narrow. X-rays enter. They bounce inside. They emerge focused.
+
+The X-rays reflect off the inner walls. Many reflections. All at grazing angles. The tube curves gradually. The X-rays follow the curve. They cannot escape. They channel through.
+
+Bundle many capillaries together. Polycapillary optics. The X-rays enter spread out. They exit concentrated. The focus is not perfect. But the gain is large.
+
+Materials:
+
+* Lead glass
+* Borosilicate glass
+* Any glass with smooth inner walls
+
+These are cheap compared to mirrors. They are robust. They work with divergent sources. Medical X-ray machines use them sometimes. Industrial inspection uses them. Handheld X-ray analyzers use them.
+
+=== Compound Refractive Lenses
+
+Make many weak lenses. Stack them in series. Together they focus.
+
+Each lens barely bends X-rays. But hundreds of them add up. The material must be light. Beryllium works. Aluminum works. Polymers work.
+
+The lenses look like buttons. Concave on both sides. This is opposite from visible light lenses. X-rays need concave to focus. Visible light needs convex.
+
+These are used at synchrotrons. They are easy to align. They are easy to adjust. They handle high power. But they absorb some X-rays. Efficiency is lower.
+
+=== Crystal Optics
+
+Crystals diffract X-rays. Bragg's law governs this. Specific angles give specific wavelengths. Bent crystals can focus.
+
+Silicon crystals work best. They are perfect. They are pure. They are cheap. Germanium also works. Diamond works but costs more.
+
+Curve the crystal carefully. X-rays hit at the Bragg angle. They diffract toward a focus. The wavelength must be precise. The angle must be precise. Everything must match.
+
+Monochromators use flat crystals. Spectrometers use bent crystals. Both need careful alignment. Both need stable temperatures. Thermal expansion ruins everything.
+
+=== Why Focusing Matters
+
+Focused X-rays mean more intensity. More intensity means faster imaging. Faster imaging means less exposure. Less exposure means safer patients.
+
+Focused X-rays mean better resolution. Better resolution means smaller features. Smaller features mean more science. More discovery. More knowledge.
+
+But focusing is hard. It is expensive. It requires precision. Not all applications need it. Sometimes a broad beam works fine. Sometimes focus is essential.
+
+Choose wisely. Use the right tool. Know the tradeoffs. Get the job done.
+
+== Medical Uses
+
+=== Diagnostic Imaging
+
+X-rays see through flesh. They stop at bone. They stop at metal. This makes them useful.
+
+Doctors use them for:
+
+* Broken bones
+* Dental problems
+* Lung diseases
+* Tumors
+* Foreign objects
+
+The patient stands or lies down. The machine aims. The exposure takes seconds. The image appears on film or digitally.
+
+Dense tissue appears white. Air appears black. Everything else is gray. Radiologists read these shades. They find disease. They find damage.
+
+=== CT Scans
+
+CT means computed tomography. It uses many X-ray images. A computer combines them. The result is a 3D image.
+
+CT scans show more detail. They show soft tissue better. They cost more. They use more radiation. Doctors use them when simple X-rays are not enough.
+
+=== Fluoroscopy
+
+This is real-time X-ray imaging. The doctor watches on a screen. The body moves. The image moves.
+
+Doctors use it for:
+
+* Guiding catheters
+* Watching swallowing
+* Finding blockages
+* Placing stents
+
+The patient receives more radiation. But the doctor sees exactly what happens. Sometimes this is necessary.
+
+=== Radiation Therapy
+
+High-dose X-rays kill cancer cells. This is radiation therapy. The X-rays are stronger. They are focused. They target tumors.
+
+The treatment takes weeks. Small doses each day. This protects healthy tissue. This gives it time to heal. Cancer cells cannot heal as well. They die.
+
+== Technology Uses
+
+=== Security Screening
+
+Airports use X-rays. They scan bags. They scan cargo. They see weapons. They see explosives.
+
+The bags pass through a tunnel. X-rays shoot through them. Sensors measure what passes through. Computers create an image.
+
+Organic materials show orange. Metals show blue. Dense items need checking. Security officers decide what is safe.
+
+=== Industrial Inspection
+
+Factories use X-rays to find defects. They check welds. They check castings. They check electronics.
+
+A bad weld can kill. A crack in a pipe can explode. X-rays find these before they fail. This saves lives. This saves money.
+
+=== Art and Archaeology
+
+Museums use X-rays on paintings. They see what is underneath. Artists painted over old canvases. They changed their minds. They hid things.
+
+X-rays show these layers. They show the artist's process. They reveal forgeries. A fake shows different materials. Different techniques. X-rays expose them.
+
+Archaeologists X-ray mummies. They do not unwrap them. They preserve them. But they still see inside. They see injuries. They see diseases. They see how people died.
+
+=== Crystallography
+
+X-ray crystallography studies molecular structure. Scientists shoot X-rays at crystals. The X-rays scatter. The pattern reveals the atomic arrangement.
+
+This is how they discovered DNA structure. Rosalind Franklin took Photo 51. It was an X-ray image. Watson and Crick used it. They built their model. They won the Nobel Prize.
+
+== Military Uses
+
+=== Weapons Inspection
+
+Militaries X-ray ammunition. They check for defects. They inspect warheads. They verify disarmament.
+
+Treaties require this. Countries must prove they destroyed weapons. X-rays show what is inside. Without opening. Without risk.
+
+=== Field Medicine
+
+Army doctors use portable X-ray machines. They work in tents. They work in trucks. They find bullets. They find shrapnel. They save soldiers.
+
+These machines are lighter now. Digital. Battery-powered. They can deploy anywhere. War zones. Disaster areas. Remote bases.
+
+=== Materials Testing
+
+Aircraft need inspection. Tanks need inspection. Ships need inspection. Cracks kill soldiers.
+
+X-rays find stress fractures. They find corrosion. They find sabotage. Regular inspection prevents failure. Failure in combat means death.
+
+=== Nuclear Weapons Development
+
+X-rays photograph explosions. Very fast explosions. Microsecond exposures. They show how bombs work.
+
+This was critical during the Cold War. Both sides tested. Both sides measured. Both sides improved designs. The X-rays captured what could not be seen otherwise.
+
+== Criminal and Unethical Uses
+
+=== Cheating at Cards
+
+X-rays can see through cards. Early machines made this easy. Casinos worried. They changed to thicker cards. They added metal foil.
+
+Modern cards resist X-rays better. But portable machines improve. The arms race continues. Some cheaters still try. Most get caught.
+
+=== Smuggling Detection
+
+This cuts both ways. Customs finds contraband. But smugglers study the images. They learn to hide better.
+
+Drugs in false compartments. Cash in machinery. Weapons in electronics. X-rays reveal them. But clever packing can confuse operators. Training matters. Experience matters.
+
+=== Industrial Espionage
+
+X-rays can reveal product internals. Competitors scan devices. They learn manufacturing secrets. They copy designs.
+
+Electronics are vulnerable. X-rays show chip layouts. They show circuit boards. They show assembly methods. Companies fight this with legal action. With encryption. With physical security.
+
+=== Privacy Violations
+
+Backscatter X-rays see through clothing. Airports used them briefly. Passengers objected. The images were too revealing.
+
+The machines were removed. But the technology exists. Abuse is possible. Regulation is necessary. Oversight is critical.
+
+== The Dangers: Abuse and Overuse
+
+=== Ionizing Radiation
+
+X-rays are ionizing radiation. They strip electrons from atoms. This damages cells. This damages DNA. This causes cancer.
+
+The damage is cumulative. Each exposure adds up. Small doses are usually safe. Many doses are not safe. There is no absolutely safe dose.
+
+=== Medical Overexposure
+
+Some doctors order too many X-rays. They want to be thorough. They want to avoid lawsuits. But each scan has risks.
+
+CT scans deliver more radiation. One CT scan equals 100 to 200 chest X-rays. Children are more vulnerable. Their cells divide faster. Damage spreads more easily.
+
+Patients must ask questions:
+
+* Is this test necessary?
+* Are there alternatives?
+* What is my total exposure?
+
+Good doctors will answer. Bad doctors will not.
+
+=== Occupational Hazards
+
+X-ray technicians face risks. Dentists face risks. Airport security workers face risks. Anyone near X-ray machines faces risks.
+
+They must wear lead aprons. They must wear dosimeters. They must limit their exposure. They must stand behind shields. They must follow protocols.
+
+Some do not. Some take shortcuts. They expose themselves. Years later they get sick. By then it is too late.
+
+=== Historical Abuses
+
+Early X-ray workers did not know the dangers. They held patients' hands during exposure. They tested machines on themselves. Many died of radiation burns. Many died of cancer.
+
+Shoe stores had X-ray machines. Children put their feet in them. Parents watched the bones. It was entertainment. It was deadly. The practice stopped in the 1960s.
+
+Some militaries tested weapons on soldiers. They made them stand near blasts. They measured the radiation. They measured the sickness. They measured the deaths. This was criminal.
+
+=== Environmental Contamination
+
+X-ray machines contain hazardous materials. Lead. Beryllium. Radioactive components. When discarded improperly they poison soil. They poison water. They poison people.
+
+Developing countries receive donated medical equipment. Some is broken. Some is outdated. Some ends up in dumps. The materials leak. Children play nearby. They get sick.
+
+== Safety Measures
+
+=== The ALARA Principle
+
+ALARA means "As Low As Reasonably Achievable." Use the least radiation necessary. Get the information needed. Stop there.
+
+This means:
+
+* Proper shielding
+* Correct exposure settings
+* Regular equipment maintenance
+* Trained operators
+* Strict protocols
+
+=== Protection Methods
+
+Lead stops X-rays. Lead aprons protect organs. Lead shields protect workers. Lead-lined rooms contain radiation.
+
+Distance helps. Radiation intensity decreases with distance. Stand back when possible. This is basic physics. This saves lives.
+
+Time matters. Less time means less exposure. Be efficient. Be quick. But do not rush. Mistakes cause retakes. Retakes mean more radiation.
+
+=== Regulation
+
+Most countries regulate X-ray use. They license facilities. They inspect equipment. They set dose limits. They enforce standards.
+
+But enforcement varies. Rich countries do better. Poor countries do worse. Private clinics sometimes cheat. They use old equipment. They skip maintenance. They endanger patients.
+
+== Modern Developments
+
+=== Digital Radiography
+
+Digital X-rays use less radiation. They create better images. They cost less over time. They replace film.
+
+The sensors are more sensitive. They need less exposure. They produce instant images. Doctors can adjust them. They can enhance them. They can share them electronically.
+
+=== Dose Reduction Technology
+
+New machines use filtered beams. They remove weak X-rays. These weak rays do not reach the detector. They only harm the patient. Filtering removes them.
+
+Pulsed fluoroscopy reduces exposure. The beam pulses on and off. The doctor sees almost continuous images. But the patient receives less radiation. The gaps are invisible.
+
+=== Alternative Technologies
+
+Ultrasound uses sound waves. It is safe for pregnant women. It shows soft tissue well. But it cannot see through bone.
+
+MRI uses magnetic fields. It is very safe. It shows incredible detail. But it is expensive. It is slow. Some patients cannot tolerate it.
+
+Doctors must choose wisely. Use the right tool. Get the information. Minimize harm.
+
+== Conclusion
+
+X-rays are powerful. X-rays are useful. X-rays are dangerous.
+
+They save lives. They find disease. They cure cancer. They make planes safer. They make buildings safer. They advance science.
+
+But they kill cells. They cause cancer. They harm workers. They pollute environments. They were abused in the past. They are still abused today.
+
+Use them wisely. Use them sparingly. Ask questions. Demand safety. Respect the radiation.
+
+The choice is simple. The stakes are high. Knowledge is protection.
+
+[appendix]
+== Basic Physics from German School Textbooks
+
+_From "Universum Physik 9-10" gymnasium curriculum_
+
+=== Wave-Particle Nature
+
+X-rays are electromagnetic waves. Like light. But shorter wavelength. Higher frequency. Higher energy.
+
+Wavelength formula:
+
+$$\lambda = \frac{c}{f}$$
+
+Where $c$ is light speed. $f$ is frequency. Shorter wavelength means higher frequency. Higher frequency means more energy per photon.
+
+Energy formula:
+
+$$E = h \cdot f = \frac{h \cdot c}{\lambda}$$
+
+Where $h$ is Planck's constant. Small wavelength means large energy. This is why X-rays penetrate matter.
+
+=== Röntgen's Discovery (1895)
+
+Wilhelm Conrad Röntgen worked in Würzburg. He studied cathode rays. He noticed fluorescence. The screen glowed. But the tube was covered. Cathode rays could not escape.
+
+Something else emerged. Something invisible. Something penetrating. He called them X-rays. X for unknown.
+
+He X-rayed his wife's hand. Bones appeared. Her ring appeared. This was November 8, 1895. Physics changed that day. Medicine changed that day.
+
+=== Basic Safety Rules
+
+Distance reduces exposure. Double distance means quarter intensity. Inverse square law. Step back. Always step back.
+
+Time matters. Half the time means half the dose. Work quickly. But work correctly.
+
+Shielding works. Lead blocks X-rays. A few millimeters help. More is better. Wear protection. Always wear protection.
+
+Never point X-rays at people. Never look into the beam. Never bypass safety interlocks. These rules are written in blood. People died learning them.
+
+=== The Electromagnetic Spectrum
+
+From long to short wavelength:
+
+* Radio waves (meters to kilometers)
+* Microwaves (millimeters to centimeters) 
+* Infrared (micrometers)
+* Visible light (400-700 nanometers)
+* Ultraviolet (10-400 nanometers)
+* X-rays (0.01-10 nanometers)
+* Gamma rays (less than 0.01 nanometers)
+
+All travel at light speed. All are electromagnetic. Only wavelength differs. Only energy differs. X-rays penetrate because energy is high.
+
+image::electromagnetic_spectrum.svg[Electromagnetic Spectrum]
+
+[appendix]
+== Glossary
+
+include::glossary.adoc[]
+
+[bibliography]
+== Sources
+
+=== Books and Print Publications
+
+* [[bushberg]] Bushberg, J.T., Seibert, J.A., Leidholdt, E.M., & Boone, J.M. (2011). _The Essential Physics of Medical Imaging_ (3rd ed.). Lippincott Williams & Wilkins. ISBN: 978-0781780575. https://www.amazon.com/Essential-Physics-Medical-Imaging-Third/dp/0781780578
+
+* [[roentgen]] Glasser, O. (1993). _Wilhelm Conrad Röntgen and the Early History of the Roentgen Rays_. Norman Publishing. ISBN: 978-0930405229. https://www.amazon.com/Wilhelm-Conrad-Rontgen-History-Roentgen/dp/0930405226
+
+* [[universum]] Becker, G., et al. (2019). _Universum Physik 9-10: Gymnasium_. Cornelsen Verlag. ISBN: 978-3064200500. German physics textbook for gymnasium classes 9-10.
+
+=== Scientific Papers
+
+* [[muller]] Müller, H.J. (1927). "Artificial Transmutation of the Gene." _Science_, 66(1699), 84-87. https://doi.org/10.1126/science.66.1699.84
+
+* [[brenner]] Brenner, D.J., & Hall, E.J. (2007). "Computed Tomography—An Increasing Source of Radiation Exposure." _New England Journal of Medicine_, 357(22), 2277-2284. https://doi.org/10.1056/NEJMra072149
+
+* [[pearce]] Pearce, M.S., et al. (2012). "Radiation exposure from CT scans in childhood and subsequent risk of leukaemia and brain tumours: a retrospective cohort study." _The Lancet_, 380(9840), 499-505. https://doi.org/10.1016/S0140-6736(12)60815-0
+
+* [[berrington]] Berrington de González, A., et al. (2009). "Projected Cancer Risks From Computed Tomographic Scans Performed in the United States in 2007." _Archives of Internal Medicine_, 169(22), 2071-2077. https://doi.org/10.1001/archinternmed.2009.440
+
+* [[camara]] Camara, C.G., Escobar, J.V., Hird, J.R., & Putterman, S.J. (2008). "Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape." _Nature_, 455, 1089-1092. https://doi.org/10.1038/nature07378
+
+=== Government and Regulatory Sources
+
+* [[fda]] U.S. Food and Drug Administration. (2023). "Medical X-ray Imaging." https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging
+
+* [[epa]] U.S. Environmental Protection Agency. (2025). "Radiation Sources and Doses." https://www.epa.gov/radiation/radiation-sources-and-doses
+
+* [[iaea]] International Atomic Energy Agency. (2014). "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards." IAEA Safety Standards Series No. GSR Part 3. https://www.iaea.org/publications/8930/radiation-protection-and-safety-of-radiation-sources-international-basic-safety-standards
+
+* [[nrc]] U.S. Nuclear Regulatory Commission. (2020). "Radiation Basics." https://www.nrc.gov/about-nrc/radiation/health-effects/radiation-basics.html
+
+=== Medical Organizations
+
+* [[acr]] American College of Radiology. (2025). "ACR Practice Parameters and Technical Standards." https://www.acr.org
+
+* [[rsna]] Radiological Society of North America. (2026). "RadiologyInfo.org - The Radiology Information Resource for Patients." https://www.radiologyinfo.org
+
+* [[who]] World Health Organization. (2016). "Communicating Radiation Risks in Paediatric Imaging: Information to Support Healthcare Discussions About Benefit and Risk." WHO Press. https://www.who.int/publications/i/item/WHO-FWC-PHE-2016.01
+
+=== Historical Sources
+
+* [[franklin]] Franklin, R.E., & Gosling, R.G. (1953). "Molecular Configuration in Sodium Thymonucleate." _Nature_, 171(4356), 740-741. https://doi.org/10.1038/171740a0
+
+* [[dance]] Dance, D.R., Christofides, S., Maidment, A.D., McLean, I.D., & Ng, K.H. (2014). _Diagnostic Radiology Physics: A Handbook for Teachers and Students_. International Atomic Energy Agency. https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564_web.pdf
+
+=== Additional Scientific Resources
+
+* [[chandra]] NASA Chandra X-ray Observatory. (2025). "X-rays & Light - How X-ray Telescopes Work." https://chandra.si.edu/xray_astro/xrays.html
+
+* [[nist]] National Institute of Standards and Technology. (2024). "X-Ray Form Factor, Attenuation, and Scattering Tables." NIST Standard Reference Database 66. https://www.nist.gov/pml/x-ray-form-factor-attenuation-and-scattering-tables
+
+* [[icru]] International Commission on Radiation Units and Measurements. (2016). "Key Data for Ionizing-Radiation Dosimetry." ICRU Report 90. https://www.icru.org
+
+=== News and Investigative Reports
+
+* [[nytimes]] Bogdanich, W. (2009). "Radiation Overdoses Point Up Dangers of CT Scans." _The New York Times_. October 15, 2009. https://www.nytimes.com/2009/10/16/us/16radiation.html
+
+* [[propublica]] ProPublica. (2010-2011). "Radiation Boom: The Radiation Gamble" investigative series. https://projects.propublica.org/graphics/radiation
+
+---
+
+_Note: This document is for educational purposes. Always consult qualified medical professionals and follow local regulations regarding X-ray use and safety._
