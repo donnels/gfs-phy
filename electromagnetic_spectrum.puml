@@ -1,5 +1,6 @@
 @startwbs
 title Electromagnetic Spectrum
+footer ©2025 Oscar Colin Donnellan
 skinparam shadowing true
 skinparam BackgroundColor #fff/aaf
 <style>
@@ -23,7 +24,7 @@ wbsDiagram {
     BackgroundColor #FFCCBC-ffffff
   }
   .xray {
-    BackgroundColor #CE93D8-ffffff
+    BackgroundColor #fff/blue
   }
   .gamma {
     BackgroundColor #B0BEC5-ffffff
@@ -50,9 +51,9 @@ wbsDiagram {
 **** Can damage DNA
 ** Short Wavelength\nHigh Energy
 *** X-rays <<xray>>
-**** 0.01-10 nm
-**** kilo-eV
-**** **IONIZING**
+**** 0.01-10 nm <<xray>>
+**** kilo-eV <<xray>>
+**** **IONIZING** <<xray>>
 *** Gamma Rays <<gamma>>
 **** < 0.01 nm
 **** mega-eV

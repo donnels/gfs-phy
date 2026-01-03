@@ -1,0 +1,477 @@
+= X-Rays: Creation, Use, and Abuse
+:backend: revealjs
+:revealjs_theme: black
+:revealjs_slideNumber: true
+:revealjs_transition: slide
+:source-highlighter: highlightjs
+
+== What X-Rays Are
+
+X-rays are electromagnetic radiation.
+
+Short wavelengths. High energy.
+
+Wilhelm Röntgen discovered them in 1895 <<roentgen>>.
+
+He called them X-rays because they were unknown.
+
+[.notes]
+--
+Wavelength: 0.01 to 10 nanometers
+Between UV and gamma rays
+--
+
+== The Electromagnetic Spectrum
+
+=== All Electromagnetic Radiation
+
+* Same phenomenon
+* Travel at light speed
+* Waves and photons
+* Only energy differs
+
+=== Radio to Gamma
+
+Radio waves: meters to kilometers
+
+Visible light: 400-700 nanometers
+
+X-rays: 0.01-10 nanometers
+
+=== Energy Relationship
+
+[.left]
+$$E = \frac{h \cdot c}{\lambda}$$
+
+Small wavelength = large energy
+
+X-rays have kiloelectronvolts
+
+== How X-Rays Interact with Matter
+
+=== Three Main Interactions
+
+1. Photoelectric Absorption
+2. Compton Scattering
+3. Pair Production
+
+Each depends on energy and target.
+
+=== Photoelectric Absorption
+
+X-ray hits electron.
+
+Electron absorbs all energy.
+
+Electron flies out.
+
+X-ray disappears.
+
+Low-energy X-rays. Heavy atoms.
+
+=== Compton Scattering
+
+X-ray hits outer electron.
+
+Both scatter.
+
+Both lose energy.
+
+Medium-energy X-rays. Light atoms.
+
+Creates noise in images.
+
+=== Pair Production
+
+X-ray near nucleus.
+
+Converts to matter.
+
+Electron + Positron appear.
+
+Only above 1.022 MeV.
+
+Einstein's equation in action.
+
+=== Cross Sections
+
+Measures interaction probability.
+
+Measured in barns: $10^{-24}$ cm²
+
+"Couldn't hit the broad side of a barn"
+
+Higher Z = higher cross section
+
+=== Attenuation
+
+[.left]
+$$I = I_0 e^{-\mu x}$$
+
+Exponential decay through matter.
+
+Different tissues = different attenuation.
+
+This creates the image.
+
+== Creating X-Rays
+
+=== The Basic Method
+
+1. Heat cathode
+2. Electrons boil off
+3. High voltage accelerates them
+4. Hit anode
+5. Sudden deceleration
+6. Energy converts to X-rays
+
+Bremsstrahlung radiation: "braking radiation"
+
+=== Equipment
+
+Tungsten anodes
+
+30,000 to 150,000 volts
+
+Water cooling essential
+
+Heat destroys tubes
+
+=== Exotic Methods
+
+Scotch tape in vacuum <<camara>>
+
+Particle accelerators (synchrotrons)
+
+Lightning and sparks
+
+Sonoluminescence
+
+Cosmic sources
+
+== Focusing X-Rays
+
+=== The Problem
+
+Glass lenses don't work.
+
+X-rays pass straight through.
+
+Refractive index ≈ 1
+
+High energy electrons can't respond.
+
+=== Grazing Incidence Mirrors
+
+Reflect at shallow angles only.
+
+Less than one degree.
+
+Total external reflection.
+
+Chandra Observatory uses this <<chandra>>.
+
+=== Zone Plates
+
+Fresnel diffraction patterns.
+
+Alternating opaque/transparent rings.
+
+Constructive interference at focus.
+
+Nanometer-scale fabrication.
+
+=== Other Methods
+
+Multilayer mirrors
+
+Capillary optics
+
+Compound refractive lenses
+
+Crystal optics (Bragg's law)
+
+== Medical Uses
+
+=== Diagnostic Imaging
+
+See through flesh.
+
+Stop at bone and metal.
+
+Broken bones, dental, lung diseases.
+
+Radiologists read gray shades <<bushberg>>.
+
+=== CT Scans
+
+Computed Tomography.
+
+Many X-ray images combined.
+
+3D reconstruction.
+
+More detail, more radiation <<brenner>>.
+
+=== Fluoroscopy
+
+Real-time X-ray imaging.
+
+Guide catheters and procedures.
+
+Watch body movements.
+
+Higher exposure but necessary.
+
+=== Radiation Therapy
+
+High-dose X-rays kill cancer.
+
+Focused on tumors.
+
+Weeks of small doses.
+
+Protects healthy tissue.
+
+== Technology Uses
+
+=== Security Screening
+
+Airport baggage scanners.
+
+See weapons and explosives.
+
+Orange = organic. Blue = metal.
+
+=== Industrial Inspection
+
+Find defects in welds.
+
+Check castings and electronics.
+
+Prevent failures.
+
+Save lives and money.
+
+=== Art and Archaeology
+
+X-ray paintings for hidden layers.
+
+Reveal forgeries.
+
+X-ray mummies without unwrapping.
+
+See ancient injuries and diseases.
+
+=== Crystallography
+
+X-ray diffraction reveals structure.
+
+Rosalind Franklin's Photo 51 <<franklin>>.
+
+Watson and Crick's DNA model.
+
+Nobel Prize discovery.
+
+== Military Uses
+
+Weapons inspection
+
+Field medicine (portable X-rays)
+
+Materials testing (aircraft, tanks)
+
+Nuclear weapons development
+
+== Criminal Uses
+
+Card cheating (see through decks)
+
+Smuggling detection (both ways)
+
+Industrial espionage (scan devices)
+
+Privacy violations (backscatter)
+
+== The Dangers
+
+=== Ionizing Radiation
+
+Strip electrons from atoms.
+
+Damage cells and DNA.
+
+Cause cancer <<muller>>.
+
+Cumulative damage.
+
+No absolutely safe dose.
+
+=== Medical Overexposure
+
+Too many X-rays ordered.
+
+CT scan = 100-200 chest X-rays <<berrington>>.
+
+Children more vulnerable <<pearce>>.
+
+Ask questions. Demand justification.
+
+=== Occupational Hazards
+
+Technicians, dentists, security workers.
+
+Must wear lead aprons.
+
+Must wear dosimeters <<icru>>.
+
+Follow protocols strictly.
+
+=== Historical Abuses
+
+Early workers didn't know dangers.
+
+Shoe store X-ray machines.
+
+Military testing on soldiers.
+
+Many died of burns and cancer.
+
+=== Environmental Contamination
+
+Lead, beryllium, radioactive components.
+
+Improper disposal poisons soil.
+
+Donated equipment in developing countries.
+
+Children play near dumps.
+
+== Safety Measures
+
+=== ALARA Principle
+
+"As Low As Reasonably Achievable" <<iaea>>
+
+Proper shielding
+
+Correct exposure settings
+
+Trained operators
+
+Strict protocols
+
+=== Protection Methods
+
+Lead shielding <<dance>>
+
+Distance (inverse square law)
+
+Time (minimize exposure)
+
+Regular equipment maintenance
+
+=== Regulation
+
+Licensed facilities <<nrc>> <<fda>>
+
+Dose limits
+
+Equipment inspection
+
+Enforcement varies by country
+
+Private clinics sometimes cheat <<nytimes>> <<propublica>>
+
+== Modern Developments
+
+=== Digital Radiography
+
+Less radiation needed <<bushberg>>
+
+Better images
+
+Instant results
+
+Electronic sharing
+
+=== Dose Reduction
+
+Filtered beams
+
+Pulsed fluoroscopy
+
+Remove harmful low-energy rays
+
+Patient receives less exposure
+
+=== Alternatives
+
+Ultrasound (sound waves, safe)
+
+MRI (magnetic fields, expensive)
+
+Choose the right tool <<acr>> <<rsna>>
+
+Minimize harm
+
+== Conclusion
+
+=== Powerful and Useful
+
+Save lives
+
+Find disease
+
+Cure cancer
+
+Advance science
+
+=== Dangerous and Deadly
+
+Kill cells
+
+Cause cancer
+
+Harm workers
+
+Pollute environments
+
+=== Use Wisely
+
+Ask questions
+
+Demand safety
+
+Respect the radiation
+
+Knowledge is protection
+
+== References
+
+See full bibliography in documentation
+
+Key sources:
+
+* Bushberg et al. _Essential Physics of Medical Imaging_
+* Brenner & Hall. CT radiation exposure
+* Franklin & Gosling. DNA Photo 51
+* Camara et al. Scotch tape X-rays
+* IAEA, NRC, FDA safety standards
+
+[appendix]
+== For More Information
+
+Full detailed document available
+
+5 PlantUML diagrams:
+
+* Photoelectric absorption
+* Compton scattering  
+* Pair production
+* Bremsstrahlung
+* Electromagnetic spectrum
+
+German textbook content included
+
+20 verified sources with working URLs

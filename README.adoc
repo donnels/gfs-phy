@@ -6,7 +6,7 @@
 
 == What X-Rays Are
 
-X-rays are electromagnetic radiation. They have short wavelengths. They have high energy. Wilhelm Röntgen discovered them in 1895. He called them X-rays because they were unknown.
+X-rays are electromagnetic radiation. They have short wavelengths. They have high energy. Wilhelm Röntgen discovered them in 1895 <<roentgen>>. He called them X-rays because they were unknown.
 
 They sit between ultraviolet light and gamma rays on the spectrum. Their wavelength ranges from 0.01 to 10 nanometers. This makes them powerful. This makes them dangerous.
 
@@ -32,7 +32,7 @@ Small wavelength means large energy. Radio waves have millielectronvolts. Visibl
 
 === The Three Main Interactions
 
-X-rays hit matter. Three things can happen. Each depends on energy. Each depends on what the X-ray hits.
+X-rays hit matter. Three things can happen. Each depends on energy. Each depends on what the X-ray hits <<bushberg>>.
 
 ==== Photoelectric Absorption
 
@@ -74,7 +74,7 @@ Cross section measures interaction probability. It is not a real area. It is an 
 
 Think of it this way. A target sits in a beam. X-rays shoot at it. How many hit? The number depends on cross section.
 
-Physicists measure cross sections in barns. One barn equals $10^{-24}$ square centimeters. This is tiny. Roughly the size of a nucleus. The name is a joke. "Couldn't hit the broad side of a barn." But at atomic scales, a barn is huge.
+Physicists measure cross sections in barns. One barn equals $10^{-24}$ square centimeters. This is tiny. Roughly the size of a nucleus. The name is a joke. "Couldn't hit the broad side of a barn." But at atomic scales, a barn is huge <<nist>>.
 
 ==== Cross Section Variables
 
@@ -141,7 +141,7 @@ The tube must be cool. Water cools most tubes. Air cools smaller tubes. Heat is 
 
 Peel tape in a vacuum. It makes X-rays. This sounds impossible. It is not.
 
-Scientists discovered this in 2008. They used a machine. They peeled tape at three centimeters per second. The tape glowed. The glow was X-rays.
+Scientists discovered this in 2008 <<camara>>. They used a machine. They peeled tape at three centimeters per second. The tape glowed. The glow was X-rays.
 
 The mechanism is triboluminescence. Peeling creates static electricity. Electrons jump across the gap. They hit adhesive molecules. Energy releases as light. Some of that light is X-rays.
 
@@ -213,7 +213,7 @@ Materials that work:
 
 The surface must be perfect. Roughness scatters X-rays. Roughness ruins focus. Polishing must be near-atomic level. This is expensive. This is difficult.
 
-Telescopes use this method. Chandra X-ray Observatory uses nested mirrors. X-rays graze one surface. Then another. They focus at a detector. The mirrors are cylinders. The X-rays enter from the side. They bounce twice. They converge.
+Telescopes use this method. Chandra X-ray Observatory uses nested mirrors <<chandra>>. X-rays graze one surface. Then another. They focus at a detector. The mirrors are cylinders. The X-rays enter from the side. They bounce twice. They converge.
 
 === Zone Plates
 
@@ -311,13 +311,13 @@ Doctors use them for:
 
 The patient stands or lies down. The machine aims. The exposure takes seconds. The image appears on film or digitally.
 
-Dense tissue appears white. Air appears black. Everything else is gray. Radiologists read these shades. They find disease. They find damage.
+Dense tissue appears white. Air appears black. Everything else is gray. Radiologists read these shades. They find disease. They find damage <<bushberg>>.
 
 === CT Scans
 
 CT means computed tomography. It uses many X-ray images. A computer combines them. The result is a 3D image.
 
-CT scans show more detail. They show soft tissue better. They cost more. They use more radiation. Doctors use them when simple X-rays are not enough.
+CT scans show more detail. They show soft tissue better. They cost more. They use more radiation <<brenner>>. Doctors use them when simple X-rays are not enough.
 
 === Fluoroscopy
 
@@ -366,7 +366,7 @@ Archaeologists X-ray mummies. They do not unwrap them. They preserve them. But t
 
 X-ray crystallography studies molecular structure. Scientists shoot X-rays at crystals. The X-rays scatter. The pattern reveals the atomic arrangement.
 
-This is how they discovered DNA structure. Rosalind Franklin took Photo 51. It was an X-ray image. Watson and Crick used it. They built their model. They won the Nobel Prize.
+This is how they discovered DNA structure. Rosalind Franklin took Photo 51 <<franklin>>. It was an X-ray image. Watson and Crick used it. They built their model. They won the Nobel Prize.
 
 == Military Uses
 
@@ -424,7 +424,7 @@ The machines were removed. But the technology exists. Abuse is possible. Regulat
 
 === Ionizing Radiation
 
-X-rays are ionizing radiation. They strip electrons from atoms. This damages cells. This damages DNA. This causes cancer.
+X-rays are ionizing radiation. They strip electrons from atoms. This damages cells. This damages DNA. This causes cancer <<muller>>.
 
 The damage is cumulative. Each exposure adds up. Small doses are usually safe. Many doses are not safe. There is no absolutely safe dose.
 
@@ -432,7 +432,7 @@ The damage is cumulative. Each exposure adds up. Small doses are usually safe. M
 
 Some doctors order too many X-rays. They want to be thorough. They want to avoid lawsuits. But each scan has risks.
 
-CT scans deliver more radiation. One CT scan equals 100 to 200 chest X-rays. Children are more vulnerable. Their cells divide faster. Damage spreads more easily.
+CT scans deliver more radiation. One CT scan equals 100 to 200 chest X-rays <<berrington>>. Children are more vulnerable <<pearce>>. Their cells divide faster. Damage spreads more easily.
 
 Patients must ask questions:
 
@@ -440,13 +440,13 @@ Patients must ask questions:
 * Are there alternatives?
 * What is my total exposure?
 
-Good doctors will answer. Bad doctors will not.
+Good doctors will answer <<who>>. Bad doctors will not.
 
 === Occupational Hazards
 
 X-ray technicians face risks. Dentists face risks. Airport security workers face risks. Anyone near X-ray machines faces risks.
 
-They must wear lead aprons. They must wear dosimeters. They must limit their exposure. They must stand behind shields. They must follow protocols.
+They must wear lead aprons. They must wear dosimeters <<icru>>. They must limit their exposure. They must stand behind shields. They must follow protocols.
 
 Some do not. Some take shortcuts. They expose themselves. Years later they get sick. By then it is too late.
 
@@ -468,7 +468,7 @@ Developing countries receive donated medical equipment. Some is broken. Some is 
 
 === The ALARA Principle
 
-ALARA means "As Low As Reasonably Achievable." Use the least radiation necessary. Get the information needed. Stop there.
+ALARA means "As Low As Reasonably Achievable." Use the least radiation necessary. Get the information needed. Stop there <<iaea>>.
 
 This means:
 
@@ -480,7 +480,7 @@ This means:
 
 === Protection Methods
 
-Lead stops X-rays. Lead aprons protect organs. Lead shields protect workers. Lead-lined rooms contain radiation.
+Lead stops X-rays. Lead aprons protect organs. Lead shields protect workers. Lead-lined rooms contain radiation <<dance>>.
 
 Distance helps. Radiation intensity decreases with distance. Stand back when possible. This is basic physics. This saves lives.
 
@@ -488,15 +488,15 @@ Time matters. Less time means less exposure. Be efficient. Be quick. But do not 
 
 === Regulation
 
-Most countries regulate X-ray use. They license facilities. They inspect equipment. They set dose limits. They enforce standards.
+Most countries regulate X-ray use. They license facilities. They inspect equipment. They set dose limits. They enforce standards <<nrc>> <<fda>>.
 
-But enforcement varies. Rich countries do better. Poor countries do worse. Private clinics sometimes cheat. They use old equipment. They skip maintenance. They endanger patients.
+But enforcement varies. Rich countries do better. Poor countries do worse. Private clinics sometimes cheat. They use old equipment. They skip maintenance. They endanger patients <<nytimes>> <<propublica>>.
 
 == Modern Developments
 
 === Digital Radiography
 
-Digital X-rays use less radiation. They create better images. They cost less over time. They replace film.
+Digital X-rays use less radiation. They create better images. They cost less over time. They replace film <<bushberg>>.
 
 The sensors are more sensitive. They need less exposure. They produce instant images. Doctors can adjust them. They can enhance them. They can share them electronically.
 
@@ -512,7 +512,7 @@ Ultrasound uses sound waves. It is safe for pregnant women. It shows soft tissue
 
 MRI uses magnetic fields. It is very safe. It shows incredible detail. But it is expensive. It is slow. Some patients cannot tolerate it.
 
-Doctors must choose wisely. Use the right tool. Get the information. Minimize harm.
+Doctors must choose wisely. Use the right tool. Get the information. Minimize harm <<acr>> <<rsna>>.
 
 == Conclusion
 
@@ -529,7 +529,7 @@ The choice is simple. The stakes are high. Knowledge is protection.
 [appendix]
 == Basic Physics from German School Textbooks
 
-_From "Universum Physik 9-10" gymnasium curriculum_
+_From "Universum Physik 9-10" gymnasium curriculum_ <<universum>>
 
 === Wave-Particle Nature
 
@@ -589,64 +589,67 @@ include::glossary.adoc[]
 [bibliography]
 == Sources
 
+[bibliography]
 === Books and Print Publications
 
-* [[bushberg]] Bushberg, J.T., Seibert, J.A., Leidholdt, E.M., & Boone, J.M. (2011). _The Essential Physics of Medical Imaging_ (3rd ed.). Lippincott Williams & Wilkins. ISBN: 978-0781780575. https://www.amazon.com/Essential-Physics-Medical-Imaging-Third/dp/0781780578
+* [[[bushberg]]] Bushberg, J.T., Seibert, J.A., Leidholdt, E.M., & Boone, J.M. (2011). _The Essential Physics of Medical Imaging_ (3rd ed.). Lippincott Williams & Wilkins. ISBN: 978-0781780575. link:https://www.amazon.com/Essential-Physics-Medical-Imaging-Third/dp/0781780578[link to amazon ^]
 
-* [[roentgen]] Glasser, O. (1993). _Wilhelm Conrad Röntgen and the Early History of the Roentgen Rays_. Norman Publishing. ISBN: 978-0930405229. https://www.amazon.com/Wilhelm-Conrad-Rontgen-History-Roentgen/dp/0930405226
+* [[[roentgen]]] Glasser, O. (1993). _Wilhelm Conrad Röntgen and the Early History of the Roentgen Rays_. Norman Publishing. ISBN: 978-0930405229. link:https://www.amazon.com/Wilhelm-Conrad-Rontgen-History-Roentgen/dp/0930405226[^]
 
-* [[universum]] Becker, G., et al. (2019). _Universum Physik 9-10: Gymnasium_. Cornelsen Verlag. ISBN: 978-3064200500. German physics textbook for gymnasium classes 9-10.
+* [[[universum]]] Becker, G., et al. (2019). _Universum Physik 9-10: Gymnasium_. Cornelsen Verlag. ISBN: 978-3064200500. German physics textbook for gymnasium classes 9-10.
 
+[bibliography]
 === Scientific Papers
 
-* [[muller]] Müller, H.J. (1927). "Artificial Transmutation of the Gene." _Science_, 66(1699), 84-87. https://doi.org/10.1126/science.66.1699.84
+* [[[muller]]] Müller, H.J. (1927). "Artificial Transmutation of the Gene." _Science_, 66(1699), 84-87. link:https://doi.org/10.1126/science.66.1699.84[^]
 
-* [[brenner]] Brenner, D.J., & Hall, E.J. (2007). "Computed Tomography—An Increasing Source of Radiation Exposure." _New England Journal of Medicine_, 357(22), 2277-2284. https://doi.org/10.1056/NEJMra072149
+* [[[brenner]]] Brenner, D.J., & Hall, E.J. (2007). "Computed Tomography—An Increasing Source of Radiation Exposure." _New England Journal of Medicine_, 357(22), 2277-2284. link:https://doi.org/10.1056/NEJMra072149[^]
 
-* [[pearce]] Pearce, M.S., et al. (2012). "Radiation exposure from CT scans in childhood and subsequent risk of leukaemia and brain tumours: a retrospective cohort study." _The Lancet_, 380(9840), 499-505. https://doi.org/10.1016/S0140-6736(12)60815-0
+* [[[pearce]]] Pearce, M.S., et al. (2012). "Radiation exposure from CT scans in childhood and subsequent risk of leukaemia and brain tumours: a retrospective cohort study." _The Lancet_, 380(9840), 499-505. link:https://doi.org/10.1016/S0140-6736(12)60815-0[^]
 
-* [[berrington]] Berrington de González, A., et al. (2009). "Projected Cancer Risks From Computed Tomographic Scans Performed in the United States in 2007." _Archives of Internal Medicine_, 169(22), 2071-2077. https://doi.org/10.1001/archinternmed.2009.440
+* [[[berrington]]] Berrington de González, A., et al. (2009). "Projected Cancer Risks From Computed Tomographic Scans Performed in the United States in 2007." _Archives of Internal Medicine_, 169(22), 2071-2077. link:https://doi.org/10.1001/archinternmed.2009.440[^]
 
-* [[camara]] Camara, C.G., Escobar, J.V., Hird, J.R., & Putterman, S.J. (2008). "Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape." _Nature_, 455, 1089-1092. https://doi.org/10.1038/nature07378
+* [[[camara]]] Camara, C.G., Escobar, J.V., Hird, J.R., & Putterman, S.J. (2008). "Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape." _Nature_, 455, 1089-1092. link:https://doi.org/10.1038/nature07378[^]
 
+[bibliography]
 === Government and Regulatory Sources
 
-* [[fda]] U.S. Food and Drug Administration. (2023). "Medical X-ray Imaging." https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging
+* [[[fda]]] U.S. Food and Drug Administration. (2023). "Medical X-ray Imaging." link:https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging[^]
 
-* [[epa]] U.S. Environmental Protection Agency. (2025). "Radiation Sources and Doses." https://www.epa.gov/radiation/radiation-sources-and-doses
+* [[[epa]]] U.S. Environmental Protection Agency. (2025). "Radiation Sources and Doses." link:https://www.epa.gov/radiation/radiation-sources-and-doses[^]
 
-* [[iaea]] International Atomic Energy Agency. (2014). "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards." IAEA Safety Standards Series No. GSR Part 3. https://www.iaea.org/publications/8930/radiation-protection-and-safety-of-radiation-sources-international-basic-safety-standards
+* [[[iaea]]] International Atomic Energy Agency. (2014). "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards." IAEA Safety Standards Series No. GSR Part 3. link:https://www.iaea.org/publications/8930/radiation-protection-and-safety-of-radiation-sources-international-basic-safety-standards[^]
 
-* [[nrc]] U.S. Nuclear Regulatory Commission. (2020). "Radiation Basics." https://www.nrc.gov/about-nrc/radiation/health-effects/radiation-basics.html
+* [[[nrc]]] U.S. Nuclear Regulatory Commission. (2020). "Radiation Basics." link:https://www.nrc.gov/about-nrc/radiation/health-effects/radiation-basics.html[^]
 
+[bibliography]
 === Medical Organizations
 
-* [[acr]] American College of Radiology. (2025). "ACR Practice Parameters and Technical Standards." https://www.acr.org
+* [[[acr]]] American College of Radiology. (2025). "ACR Practice Parameters and Technical Standards." link:https://www.acr.org[^]
 
-* [[rsna]] Radiological Society of North America. (2026). "RadiologyInfo.org - The Radiology Information Resource for Patients." https://www.radiologyinfo.org
+* [[[rsna]]] Radiological Society of North America. (2026). "RadiologyInfo.org - The Radiology Information Resource for Patients." link:https://www.radiologyinfo.org[^]
 
-* [[who]] World Health Organization. (2016). "Communicating Radiation Risks in Paediatric Imaging: Information to Support Healthcare Discussions About Benefit and Risk." WHO Press. https://www.who.int/publications/i/item/WHO-FWC-PHE-2016.01
+* [[[who]]] World Health Organization. (2016). "Communicating Radiation Risks in Paediatric Imaging: Information to Support Healthcare Discussions About Benefit and Risk." WHO Press. link:https://www.who.int/publications/i/item/WHO-FWC-PHE-2016.01[^]
 
+[bibliography]
 === Historical Sources
 
-* [[franklin]] Franklin, R.E., & Gosling, R.G. (1953). "Molecular Configuration in Sodium Thymonucleate." _Nature_, 171(4356), 740-741. https://doi.org/10.1038/171740a0
+* [[[franklin]]] Franklin, R.E., & Gosling, R.G. (1953). "Molecular Configuration in Sodium Thymonucleate." _Nature_, 171(4356), 740-741. link:https://doi.org/10.1038/171740a0[^]
 
-* [[dance]] Dance, D.R., Christofides, S., Maidment, A.D., McLean, I.D., & Ng, K.H. (2014). _Diagnostic Radiology Physics: A Handbook for Teachers and Students_. International Atomic Energy Agency. https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564_web.pdf
+* [[[dance]]] Dance, D.R., Christofides, S., Maidment, A.D., McLean, I.D., & Ng, K.H. (2014). _Diagnostic Radiology Physics: A Handbook for Teachers and Students_. International Atomic Energy Agency. link:https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564_web.pdf[^]
 
+[bibliography]
 === Additional Scientific Resources
 
-* [[chandra]] NASA Chandra X-ray Observatory. (2025). "X-rays & Light - How X-ray Telescopes Work." https://chandra.si.edu/xray_astro/xrays.html
+* [[[chandra]]] NASA Chandra X-ray Observatory. (2025). "X-rays & Light - How X-ray Telescopes Work." link:https://chandra.si.edu/xray_astro/xrays.html[^]
 
-* [[nist]] National Institute of Standards and Technology. (2024). "X-Ray Form Factor, Attenuation, and Scattering Tables." NIST Standard Reference Database 66. https://www.nist.gov/pml/x-ray-form-factor-attenuation-and-scattering-tables
+* [[[nist]]] National Institute of Standards and Technology. (2024). "X-Ray Form Factor, Attenuation, and Scattering Tables." NIST Standard Reference Database 66. link:https://www.nist.gov/pml/x-ray-form-factor-attenuation-and-scattering-tables[^]
 
-* [[icru]] International Commission on Radiation Units and Measurements. (2016). "Key Data for Ionizing-Radiation Dosimetry." ICRU Report 90. https://www.icru.org
+* [[[icru]]] International Commission on Radiation Units and Measurements. (2016). "Key Data for Ionizing-Radiation Dosimetry." ICRU Report 90. link:https://www.icru.org[^]
 
+[bibliography]
 === News and Investigative Reports
 
-* [[nytimes]] Bogdanich, W. (2009). "Radiation Overdoses Point Up Dangers of CT Scans." _The New York Times_. October 15, 2009. https://www.nytimes.com/2009/10/16/us/16radiation.html
+* [[[nytimes]]] Bogdanich, W. (2009). "Radiation Overdoses Point Up Dangers of CT Scans." _The New York Times_. October 15, 2009. link:https://www.nytimes.com/2009/10/16/us/16radiation.html[^]
 
-* [[propublica]] ProPublica. (2010-2011). "Radiation Boom: The Radiation Gamble" investigative series. https://projects.propublica.org/graphics/radiation
-
----
-
-_Note: This document is for educational purposes. Always consult qualified medical professionals and follow local regulations regarding X-ray use and safety._
+* [[[propublica]]] ProPublica. (2010-2011). "Radiation Boom: The Radiation Gamble" investigative series. link:https://projects.propublica.org/graphics/radiation[^]
